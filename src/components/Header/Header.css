@@ -1,0 +1,71 @@
+.header {
+    position: sticky;
+    top: 0;
+    padding: 39px 0;
+    border-bottom: 1px solid #67BB5A;
+    background-color: white;
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 75px;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header__link {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    color: black;
+    letter-spacing: 0%;
+}
+
+.header__inp {
+    width: 521px;
+    border-radius: 5px;
+    border: 1px solid #67BB5A;
+    padding: 12px 12px 12px 58px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #67BB5A;
+    background-repeat: no-repeat;
+    background-size: 24px;
+    outline: none;
+    background-position: 24px;
+    background-image: url(../../assets/search.svg);
+}
+
+.header__inp::placeholder {
+    color: #B5C3C9;
+}
+
+.header__btn {
+    width: 128px;
+    padding: 12px 0;
+    text-align: center;
+    background-color: #67BB5A;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    
+}
